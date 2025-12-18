@@ -1,0 +1,109 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-background: #ffffff;
+    --color-foreground: #020817;
+
+    --color-card: #ffffff;
+    --color-card-foreground: #020817;
+
+    --color-popover: #ffffff;
+    --color-popover-foreground: #020817;
+
+    --color-primary: #4f46e5;
+    /* indigo-600 */
+    --color-primary-foreground: #f8fafc;
+
+    --color-secondary: #f1f5f9;
+    --color-secondary-foreground: #0f172a;
+
+    --color-muted: #f1f5f9;
+    --color-muted-foreground: #64748b;
+
+    --color-accent: #f1f5f9;
+    --color-accent-foreground: #0f172a;
+
+    --color-destructive: #ef4444;
+    --color-destructive-foreground: #f8fafc;
+
+    --color-success: #10b981;
+    --color-success-foreground: #f8fafc;
+
+    --color-warning: #f59e0b;
+    --color-warning-foreground: #f8fafc;
+
+    --color-error: #ef4444;
+    --color-error-foreground: #f8fafc;
+
+    --color-border: #e2e8f0;
+    --color-input: #e2e8f0;
+    --color-ring: #4f46e5;
+
+    --color-surface: #ffffff;
+
+    --color-text-primary: #020817;
+    --color-text-secondary: #64748b;
+
+    --radius: 0.5rem;
+  }
+
+  /* Dark mode */
+  .dark {
+    --color-background: #020617;
+    /* Slate 950 */
+    --color-foreground: #f8fafc;
+
+    --color-card: #020617;
+    --color-card-foreground: #f8fafc;
+
+    --color-popover: #020617;
+    --color-popover-foreground: #f8fafc;
+
+    --color-primary: #6366f1;
+    /* indigo-500 */
+    --color-primary-foreground: #f8fafc;
+
+    --color-secondary: #1e293b;
+    --color-secondary-foreground: #f8fafc;
+
+    --color-muted: #1e293b;
+    --color-muted-foreground: #94a3b8;
+
+    --color-accent: #1e293b;
+    --color-accent-foreground: #f8fafc;
+
+    --color-destructive: #7f1d1d;
+    --color-destructive-foreground: #f8fafc;
+
+    --color-success: #059669;
+    --color-success-foreground: #f8fafc;
+
+    --color-warning: #d97706;
+    --color-warning-foreground: #f8fafc;
+
+    --color-error: #ef4444;
+    --color-error-foreground: #f8fafc;
+
+    --color-border: #1e293b;
+    --color-input: #1e293b;
+    --color-ring: #6366f1;
+
+    --color-surface: #0f172a;
+
+    --color-text-primary: #f8fafc;
+    --color-text-secondary: #94a3b8;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
